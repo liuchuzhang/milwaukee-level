@@ -1,0 +1,372 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1078B55A6B19F8C205969093 /* Level60@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 232AFACC1BA8ADC6E63BB681 /* Level60@3x.png */; };
+		1093CDA8952AD1B7AEF5990D /* Tone.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01C6FB05D05567819673588 /* Tone.swift */; };
+		4871A07291C4FA17CB134224 /* MiwoqiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C10F068330BC4C4F17B53CA /* MiwoqiApp.swift */; };
+		4AB0731D1AF98DA0B3CCE880 /* Measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60769439DD4BBE469D45BEC5 /* Measurement.swift */; };
+		583EA2F652D578F07B8E869F /* Panel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4931E1E935A87368DF96F418 /* Panel.swift */; };
+		834DD5DFBA267DA80D9853B2 /* LevelModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC80A20614C20395C25E7C03 /* LevelModel.swift */; };
+		87F77E13A71FFC45C2D3D0F8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 39116C5A8A92F84E17A74AAA /* Assets.xcassets */; };
+		B9E334CF2608FFD992D19CBE /* Level60@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = E3F782A1B181A8C0E90C3D09 /* Level60@2x.png */; };
+		E03BF5FA90511EAC01DF9C70 /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = E66445E28E4E78C1A034B7B9 /* Sound.swift */; };
+		FCC8F2EBEC5E19DBF5F7F0B2 /* Dial.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7FBCA9C054D9B52E2E2BF12 /* Dial.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1FAED4C30078A1C25CFBBCA7 /* Miwoqi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Miwoqi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		232AFACC1BA8ADC6E63BB681 /* Level60@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "Level60@3x.png"; sourceTree = "<group>"; };
+		39116C5A8A92F84E17A74AAA /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4931E1E935A87368DF96F418 /* Panel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Panel.swift; sourceTree = "<group>"; };
+		547276CB27C7A5CF47C4E65C /* Debug.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Debug.plist; sourceTree = "<group>"; };
+		60769439DD4BBE469D45BEC5 /* Measurement.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Measurement.swift; sourceTree = "<group>"; };
+		8C10F068330BC4C4F17B53CA /* MiwoqiApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MiwoqiApp.swift; sourceTree = "<group>"; };
+		B01C6FB05D05567819673588 /* Tone.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Tone.swift; sourceTree = "<group>"; };
+		C7FBCA9C054D9B52E2E2BF12 /* Dial.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Dial.swift; sourceTree = "<group>"; };
+		E3F782A1B181A8C0E90C3D09 /* Level60@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "Level60@2x.png"; sourceTree = "<group>"; };
+		E66445E28E4E78C1A034B7B9 /* Sound.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Sound.swift; sourceTree = "<group>"; };
+		FC80A20614C20395C25E7C03 /* LevelModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LevelModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E1E41DEC94CC4C4C7826C3B7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00C2366B7C31239A2173F0C0 = {
+			isa = PBXGroup;
+			children = (
+				C9AD1C6C74724291477E6C38 /* Products */,
+				5CF334684358C91E132E1277 /* Frameworks */,
+				933DA19ECE16D3806F25C23D /* Miwoqi */,
+			);
+			sourceTree = "<group>";
+		};
+		5CF334684358C91E132E1277 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				705F93428DA901FE29A250CF /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		705F93428DA901FE29A250CF /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		933DA19ECE16D3806F25C23D /* Miwoqi */ = {
+			isa = PBXGroup;
+			children = (
+				C7FBCA9C054D9B52E2E2BF12 /* Dial.swift */,
+				FC80A20614C20395C25E7C03 /* LevelModel.swift */,
+				60769439DD4BBE469D45BEC5 /* Measurement.swift */,
+				8C10F068330BC4C4F17B53CA /* MiwoqiApp.swift */,
+				4931E1E935A87368DF96F418 /* Panel.swift */,
+				E66445E28E4E78C1A034B7B9 /* Sound.swift */,
+				B01C6FB05D05567819673588 /* Tone.swift */,
+				39116C5A8A92F84E17A74AAA /* Assets.xcassets */,
+				E3F782A1B181A8C0E90C3D09 /* Level60@2x.png */,
+				232AFACC1BA8ADC6E63BB681 /* Level60@3x.png */,
+				547276CB27C7A5CF47C4E65C /* Debug.plist */,
+			);
+			name = Miwoqi;
+			path = Miwoqi;
+			sourceTree = "<group>";
+		};
+		C9AD1C6C74724291477E6C38 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1FAED4C30078A1C25CFBBCA7 /* Miwoqi.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F1C1288423BB26892D2605FA /* Miwoqi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 971C6CA20B92E9DB79C79A43 /* Build configuration list for PBXNativeTarget "Miwoqi" */;
+			buildPhases = (
+				0F42329099D4F4D23287D7BF /* Sources */,
+				E1E41DEC94CC4C4C7826C3B7 /* Frameworks */,
+				CF12C049D11CB3ACC45B4CC2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Miwoqi;
+			productName = Miwoqi;
+			productReference = 1FAED4C30078A1C25CFBBCA7 /* Miwoqi.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		048A97CB0D75E098A094C3A9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1300;
+				LastUpgradeCheck = 1300;
+			};
+			buildConfigurationList = 008604AC461ECC05BB3E9BD6 /* Build configuration list for PBXProject "Miwoqi" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 00C2366B7C31239A2173F0C0;
+			productRefGroup = C9AD1C6C74724291477E6C38 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F1C1288423BB26892D2605FA /* Miwoqi */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CF12C049D11CB3ACC45B4CC2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87F77E13A71FFC45C2D3D0F8 /* Assets.xcassets in Resources */,
+				B9E334CF2608FFD992D19CBE /* Level60@2x.png in Resources */,
+				1078B55A6B19F8C205969093 /* Level60@3x.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0F42329099D4F4D23287D7BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FCC8F2EBEC5E19DBF5F7F0B2 /* Dial.swift in Sources */,
+				834DD5DFBA267DA80D9853B2 /* LevelModel.swift in Sources */,
+				4AB0731D1AF98DA0B3CCE880 /* Measurement.swift in Sources */,
+				4871A07291C4FA17CB134224 /* MiwoqiApp.swift in Sources */,
+				583EA2F652D578F07B8E869F /* Panel.swift in Sources */,
+				E03BF5FA90511EAC01DF9C70 /* Sound.swift in Sources */,
+				1093CDA8952AD1B7AEF5990D /* Tone.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A742E8166DF9FC818D9C39A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				EXCLUDED_SOURCE_FILE_NAMES = (
+					"Level60@2x.png",
+					"Level60@3x.png",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "米沃奇水平尺";
+				INFOPLIST_KEY_NSMotionUsageDescription = "使用运动传感器测量手机倾角并提供水平提示，数据仅在设备上处理。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liuchuzhang.miwoqi.level;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1DC6B21C332566FE1279B9DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				EXCLUDED_SOURCE_FILE_NAMES = Assets.xcassets;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Miwoqi/Debug.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "米沃奇水平尺";
+				INFOPLIST_KEY_NSMotionUsageDescription = "使用运动传感器测量手机倾角并提供水平提示，数据仅在设备上处理。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liuchuzhang.miwoqi.level;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A571067E8D7D3656F386D5C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E9142143941CEF41B0DDCA64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		008604AC461ECC05BB3E9BD6 /* Build configuration list for PBXProject "Miwoqi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A571067E8D7D3656F386D5C0 /* Debug */,
+				E9142143941CEF41B0DDCA64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		971C6CA20B92E9DB79C79A43 /* Build configuration list for PBXNativeTarget "Miwoqi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A742E8166DF9FC818D9C39A /* Release */,
+				1DC6B21C332566FE1279B9DF /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 048A97CB0D75E098A094C3A9 /* Project object */;
+}
